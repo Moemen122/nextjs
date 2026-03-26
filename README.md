@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Portfolio Website
+
+A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS.
+
+## Features
+
+- **Page-based Routing**: Multiple pages (Home, About, Projects, Contact) using Next.js App Router
+- **Server-Side Rendering**: Projects page uses async server components for data fetching
+- **Responsive Design**: Mobile-first design with Tailwind CSS
+- **Image Optimization**: Next.js Image component for optimized image loading
+- **TypeScript**: Full type safety throughout the application
+- **CSS Modules**: Example CSS module styling in ProjectCard component
+- **Dark Mode Support**: Automatic dark mode based on system preferences
+
+## Project Structure
+
+```
+portfolio-website/
+├── app/
+│   ├── about/
+│   │   └── page.tsx          # About page
+│   ├── contact/
+│   │   └── page.tsx          # Contact page
+│   ├── projects/
+│   │   ├── page.tsx          # Projects page (SSR)
+│   │   └── ProjectCard.module.css  # CSS Module example
+│   ├── layout.tsx            # Root layout with navigation
+│   ├── page.tsx              # Home page
+│   └── globals.css           # Global styles
+├── components/
+│   └── Navigation.tsx        # Navigation component
+└── public/
+    └── (add your images here)
+```
 
 ## Getting Started
 
-First, run the development server:
+1. Navigate to the project directory:
+
+```bash
+cd portfolio-website
+```
+
+2. Add your images to the `/public` folder:
+   - profile.jpg (400x400px recommended)
+   - about-image.jpg (600x400px recommended)
+   - project1.jpg, project2.jpg, project3.jpg (800x600px recommended)
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customization
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Update Personal Information
 
-## Learn More
+1. Edit `app/page.tsx` to update your name and tagline
+2. Edit `app/about/page.tsx` to add your bio and skills
+3. Edit `app/projects/page.tsx` to add your actual projects
 
-To learn more about Next.js, take a look at the following resources:
+### Styling Options
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The project uses Tailwind CSS by default, but also includes an example of CSS Modules:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- See `app/projects/ProjectCard.module.css` for CSS Module usage
+- You can add more CSS modules or use styled-components if preferred
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Deploy to Vercel (Recommended)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push your code to GitHub
+2. Visit [vercel.com](https://vercel.com)
+3. Import your repository
+4. Vercel will automatically detect Next.js and deploy
+
+### Other Platforms
+
+- **Netlify**: Connect your GitHub repo and deploy
+- **AWS Amplify**: Use the Amplify console to deploy
+- **Docker**: Build with `npm run build` and serve with `npm start`
+
+## Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm start` - Start production server
+- `npm run lint` - Run ESLint
+
+## Technologies Used
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+- ESLint
+
+## License
+
+MIT
